@@ -1,0 +1,6 @@
+*.o
+*.exe
+.vscode/
+tests/tempCodeRunnerFile.cpp
+tests/.cph/
+data/wal_files/
